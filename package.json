@@ -1,0 +1,19 @@
+{
+  "name": "faihub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Community-powered AI API sharing platform",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply faihub-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply faihub-db --remote"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20261226.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.54.0"
+  }
+}
